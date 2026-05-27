@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Praias",
+    "slug": "praias",
+    "description": "Destinos de sol, mar, ilhas, vilarejos costeiros e dias leves perto da água"
+  },
+  {
+    "name": "Cultura",
+    "slug": "cultura",
+    "description": "Cidades históricas, museus, arquitetura, festas populares e experiências locais"
+  },
+  {
+    "name": "Natureza",
+    "slug": "natureza",
+    "description": "Trilhas, montanhas, parques, cachoeiras e viagens ao ar livre"
+  },
+  {
+    "name": "Gastronomia",
+    "slug": "gastronomia",
+    "description": "Sabores regionais, mercados, restaurantes e roteiros para comer bem"
+  },
+  {
+    "name": "Planejamento",
+    "slug": "planejamento",
+    "description": "Quando ir, como organizar mala, orçamento, transporte e ritmo do roteiro"
+  }
+]

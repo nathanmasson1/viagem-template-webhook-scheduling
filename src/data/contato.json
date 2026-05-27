@@ -1,0 +1,86 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Somando Destinos para sugestões de destinos, parcerias de turismo ou pautas de viagem.",
+    "image": "/images/somando-destinos-hero.png"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Vamos somar",
+    "titleAccent": "novos destinos",
+    "subtitle": "Envie sugestões de pauta, ideias de roteiros, convites de turismo ou mensagens sobre o projeto."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@somandodestinos.com.br",
+      "description": "Para sugestões, imprensa e parcerias."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg>",
+      "title": "Sugestões",
+      "detail": "Indique um destino",
+      "description": "Conte quais cidades, praias ou roteiros você quer ver por aqui."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 16l10 5 10-5\"/><path d=\"M2 12l10 5 10-5\"/><path d=\"M12 3l10 5-10 5L2 8l10-5z\"/></svg>",
+      "title": "Parcerias",
+      "detail": "Turismo e marcas",
+      "description": "Avaliamos projetos, destinos e experiências alinhados ao nosso editorial."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulário abaixo e retornaremos assim que possível.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "destino",
+        "label": "Sugestão de destino"
+      },
+      {
+        "value": "roteiro",
+        "label": "Sugestão de roteiro"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Escreva sua mensagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Somando Destinos vende pacotes de viagem?",
+        "a": "Não. Somos um site editorial de turismo com guias, roteiros e inspirações para planejamento."
+      },
+      {
+        "q": "Posso sugerir uma cidade ou roteiro?",
+        "a": "Sim. Sugestões de destinos, experiências e dúvidas de viagem são bem-vindas."
+      },
+      {
+        "q": "Vocês fazem parcerias com destinos e marcas?",
+        "a": "Avaliamos parcerias editoriais quando existe alinhamento com o público e transparência na comunicação."
+      },
+      {
+        "q": "As informações dos guias são definitivas?",
+        "a": "Não. Horários, preços, regras e condições locais podem mudar. Sempre confirme detalhes antes de viajar."
+      }
+    ]
+  }
+}

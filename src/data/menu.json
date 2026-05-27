@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Início",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Roteiros",
+      "href": "/blog",
+      "showCategories": true
+    },
+    {
+      "label": "Praias",
+      "href": "/blog?cat=praias"
+    },
+    {
+      "label": "Cultura",
+      "href": "/blog?cat=cultura"
+    },
+    {
+      "label": "Natureza",
+      "href": "/blog?cat=natureza"
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg width="330" height="72" viewBox="0 0 330 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">De Volta ao Controle</title>
+  <desc id="desc">Logotipo do site De Volta ao Controle</desc>
+  <rect x="4" y="6" width="60" height="60" rx="16" fill="#0B7F79"/>
+  <path d="M35.3 19.4C44.4 19.4 51.8 26.8 51.8 35.9C51.8 45 44.4 52.4 35.3 52.4C26.2 52.4 18.8 45 18.8 35.9C18.8 31.8 20.3 28.1 22.8 25.2" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M21.4 16.8V27.7H32.3" stroke="#F2C36B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29.3 36.4L33.3 40.4L42.5 29.9" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="32" fill="#12313A" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">De Volta</text>
+  <text x="78" y="55" fill="#0B7F79" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">ao Controle</text>
+  <path d="M78 62H246" stroke="#E45F4D" stroke-width="3" stroke-linecap="round"/>
+</svg>

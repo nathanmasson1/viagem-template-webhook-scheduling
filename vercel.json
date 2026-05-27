@@ -1,0 +1,24 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/process-sequences",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/publish-scheduled",
+      "schedule": "0 0 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/teste.php",
+      "destination": "/problemas-de-erecao",
+      "permanent": true
+    },
+    {
+      "source": "/proteses_penianas.php",
+      "destination": "/proteses-penianas",
+      "permanent": true
+    }
+  ]
+}

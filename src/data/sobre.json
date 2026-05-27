@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça o Somando Destinos, um site de viagens com roteiros, dicas de turismo e inspiração para planejar melhor.",
+    "image": "/images/somando-destinos-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nós",
+    "title": "Viagens que somam",
+    "titleAccent": "memórias e caminhos",
+    "subtitle": "Criamos conteúdos para ajudar viajantes a escolher destinos, organizar roteiros e viver experiências com mais contexto e menos pressa."
+  },
+  "story": {
+    "label": "Nossa proposta",
+    "title": "Curadoria para",
+    "titleAccent": "viajar melhor",
+    "paragraphs": [
+      "O Somando Destinos nasceu para aproximar planejamento e encantamento. A viagem fica melhor quando você entende o lugar, respeita seu ritmo e escolhe experiências que combinam com o seu momento.",
+      "Falamos de praias, cidades históricas, natureza, gastronomia e organização de viagem com uma linguagem prática, visual e direta.",
+      "Nosso objetivo é ajudar você a transformar ideias soltas em roteiros possíveis, com espaço para descanso, descoberta e boas histórias."
+    ],
+    "stats": [
+      {
+        "number": "5",
+        "label": "temas"
+      },
+      {
+        "number": "3",
+        "label": "ritmos"
+      },
+      {
+        "number": "30+",
+        "label": "ideias"
+      },
+      {
+        "number": "BR",
+        "label": "origem"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que guia cada roteiro",
+    "subtitle": "Cada guia busca equilibrar inspiração, informação útil e respeito ao destino visitado.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Contexto",
+        "text": "Valorizamos história, cultura, natureza e costumes locais para que a viagem tenha mais sentido."
+      },
+      {
+        "number": "02",
+        "title": "Ritmo realista",
+        "text": "Preferimos roteiros possíveis, com tempo para deslocamentos, descanso e descobertas fora do plano."
+      },
+      {
+        "number": "03",
+        "title": "Boas escolhas",
+        "text": "Organizamos dicas para ajudar você a decidir quando ir, o que priorizar e como montar uma experiência melhor."
+      },
+      {
+        "number": "04",
+        "title": "Encantamento",
+        "text": "Viagem também é imaginação: queremos abrir vontade de conhecer lugares novos e olhar melhor para os conhecidos."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Como ajudamos",
+    "title": "Do desejo ao roteiro",
+    "items": [
+      {
+        "year": "Escolher",
+        "title": "Definir o tipo de experiência",
+        "text": "Praia, cultura, natureza, gastronomia ou descanso: você começa pelo clima da viagem."
+      },
+      {
+        "year": "Planejar",
+        "title": "Organizar tempo e deslocamentos",
+        "text": "Mostramos prioridades, épocas interessantes e cuidados para montar dias mais fluidos."
+      },
+      {
+        "year": "Viver",
+        "title": "Aproveitar com presença",
+        "text": "Sugerimos experiências que valorizam o lugar sem transformar a viagem em uma corrida."
+      },
+      {
+        "year": "Guardar",
+        "title": "Somar memórias",
+        "text": "Cada destino vira história quando encontra seu jeito de viajar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pronto para escolher",
+    "titleAccent": "o próximo caminho?",
+    "text": "Explore os roteiros e encontre uma ideia de viagem que combine com o seu momento.",
+    "ctaPrimary": {
+      "text": "Ver roteiros",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

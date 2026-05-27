@@ -1,0 +1,95 @@
+{
+  "googleAnalytics": {
+    "measurementId": ""
+  },
+  "metaPixel": {
+    "pixelId": ""
+  },
+  "socialShare": {
+    "enabled": true,
+    "sectionTitle": "Compartilhe nas redes sociais",
+    "platforms": [
+      "facebook",
+      "twitter",
+      "whatsapp",
+      "linkedin",
+      "telegram",
+      "pinterest"
+    ],
+    "style": "icon"
+  },
+  "cookieConsent": {
+    "enabled": true,
+    "headline": "Privacidade e Cookies",
+    "description": "Usamos cookies para melhorar sua experiência. Ao clicar em \"Aceitar\", você concorda com nossa política de privacidade.",
+    "buttonAccept": "Aceitar",
+    "buttonReject": "Ler política",
+    "rejectUrl": "/privacidade",
+    "position": "bottom"
+  },
+  "seo": {
+    "enabled": true,
+    "orgName": "Somando Destinos",
+    "orgLogo": "/images/somando-destinos-logo.png",
+    "sameAs": [],
+    "articleSchema": true,
+    "breadcrumbSchema": true,
+    "websiteSchema": true
+  },
+  "relatedPosts": {
+    "enabled": true,
+    "count": 3
+  },
+  "adsense": {
+    "publisherId": ""
+  },
+  "redirects": {
+    "enabled": true
+  },
+  "ai": {
+    "provider": "openai",
+    "apiKey": "",
+    "pexelsApiKey": ""
+  },
+  "searchConsole": {
+    "verificationTag": "",
+    "siteUrl": "",
+    "serviceAccountJson": ""
+  },
+  "affiliates": {
+    "enabled": true,
+    "amazonTag": "",
+    "defaultButtonText": "Ver oferta",
+    "buttonColor": "#D88A4A",
+    "showPrices": true,
+    "showRatings": true,
+    "showProscons": true,
+    "showBadges": true,
+    "disclaimer": "Este artigo pode conter links de afiliado. Podemos receber uma comissão por compras feitas através deles.",
+    "showDisclaimer": true
+  },
+  "emailList": {
+    "brevoApiKey": "",
+    "brevoListId": "",
+    "popup": {
+      "enabled": false,
+      "headline": "Receba roteiros de viagem",
+      "subheadline": "Dicas de destinos, turismo e planejamento no seu e-mail.",
+      "triggerType": "scroll",
+      "triggerValue": 20,
+      "showOnce": false
+    },
+    "sidebar": {
+      "enabled": false,
+      "headline": "Newsletter",
+      "subheadline": "Receba novas ideias de viagem."
+    },
+    "inline": {
+      "enabled": false,
+      "headline": "Gostando do conteúdo?",
+      "subheadline": "Receba roteiros como este direto no seu e-mail.",
+      "position": 3
+    },
+    "sequences": []
+  }
+}

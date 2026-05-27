@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "badge": "Roteiros, destinos e experiências",
+    "title": "Some histórias ao seu próximo destino",
+    "subtitle": "O Somando Destinos reúne guias de viagem, ideias de roteiros e dicas práticas para quem quer explorar com calma, curiosidade e escolhas mais inteligentes.",
+    "ctaPrimary": {
+      "text": "Explorar roteiros",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "image": "/images/somando-destinos-hero.png",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "roteiros curtos para escapadas"
+      },
+      {
+        "number": "7+",
+        "label": "estilos de viagem para combinar"
+      },
+      {
+        "number": "BR",
+        "label": "Brasil como ponto de partida"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "30",
+        "suffix": "+",
+        "label": "ideias de viagem",
+        "detail": "praia, cultura, natureza e gastronomia"
+      },
+      {
+        "number": "3",
+        "suffix": "",
+        "label": "ritmos de roteiro",
+        "detail": "bate-volta, fim de semana e férias"
+      },
+      {
+        "number": "100",
+        "suffix": "%",
+        "label": "curadoria prática",
+        "detail": "dicas para planejar sem complicar"
+      },
+      {
+        "number": "0",
+        "suffix": "",
+        "label": "turismo no piloto automático",
+        "detail": "mais contexto, menos checklist vazio"
+      }
+    ],
+    "brands": [
+      "Praias",
+      "Natureza",
+      "Cultura",
+      "Gastronomia",
+      "Romance",
+      "Família",
+      "Aventura"
+    ]
+  },
+  "postsGrid": {
+    "label": "Guias em destaque",
+    "title": "Roteiros para começar a imaginar a viagem",
+    "subtitle": "Seleções objetivas para escolher destino, montar dias melhores e aproveitar cada lugar com mais presença.",
+    "limit": 6,
+    "ctaText": "Ver todos os roteiros",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Somando Destinos",
+    "title": "Viagem boa começa",
+    "titleAccent": "antes da mala",
+    "text1": "Acreditamos que viajar é somar paisagens, encontros, sabores e pequenas descobertas que mudam o jeito de lembrar de um lugar.",
+    "text2": "Nossos guias ajudam você a transformar vontade em plano: quando ir, como organizar o roteiro, o que priorizar e como deixar espaço para o inesperado.",
+    "ctaPrimary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Falar com a gente",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Escolha o clima da viagem",
+        "description": "Praia, serra, cidade histórica, aventura ou descanso: comece pelo tipo de experiência que você quer viver."
+      },
+      {
+        "number": "02",
+        "title": "Monte dias possíveis",
+        "description": "Roteiros com ritmo realista, deslocamentos mais claros e sugestões para aproveitar sem correr de ponto em ponto."
+      },
+      {
+        "number": "03",
+        "title": "Viaje com mais contexto",
+        "description": "Dicas de cultura, gastronomia, épocas boas e detalhes que ajudam cada destino a fazer mais sentido."
+      }
+    ]
+  }
+}

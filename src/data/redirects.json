@@ -1,0 +1,18 @@
+[
+  {
+    "from": "/teste.php",
+    "to": "/problemas-de-erecao",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1779835057665"
+  },
+  {
+    "from": "/proteses_penianas.php",
+    "to": "/proteses-penianas",
+    "type": 301,
+    "enabled": true,
+    "note": "",
+    "id": "r_1779835075891"
+  }
+]

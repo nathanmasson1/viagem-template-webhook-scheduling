@@ -1,0 +1,49 @@
+{
+  "name": "Somando Destinos",
+  "description": "Guias, roteiros e inspirações para planejar viagens com mais leveza, cultura e boas escolhas pelo Brasil e pelo mundo.",
+  "url": "https://somandodestinos.com.br",
+  "author": "Somando Destinos",
+  "language": "pt-BR",
+  "logo": "/images/somando-destinos-logo.png",
+  "footerLogo": "/images/somando-destinos-logo.png",
+  "favicon": "/favicon.svg",
+  "logoMark": "SD",
+  "ctaText": "Explorar roteiros",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#2f6f8f",
+    "accent": "#d88a4a",
+    "font": "outfit",
+    "dark": "#162d3d"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@somandodestinos.com.br",
+    "phone": "",
+    "address": "",
+    "name": "Somando Destinos"
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Somando Destinos",
+    "description": "Roteiros de viagem, dicas de turismo e curadoria de destinos para transformar planos em experiências memoráveis."
+  }
+}
